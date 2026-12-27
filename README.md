@@ -5,7 +5,7 @@
 
 ### Tentang Saya
 
-Saya adalah mahasiswa S1 Teknik Informatika di Universitas Negeri Surabaya dengan IPK 3.69. Saya memiliki minat besar di bidang **pengembangan web**, khususnya **backend development**. Selama kuliah dan pelatihan, saya aktif mengembangkan berbagai proyek, mulai dari aplikasi web realtime hingga RESTful API, dengan teknologi seperti Node.js, Express, Next.js, Prisma, dan Laravel.
+Saya adalah mahasiswa S1 Teknik Informatika di Universitas Negeri Surabaya dengan IPK 3.69. Saya memiliki minat besar di bidang **pengembangan web**, khususnya **backend development**. Selama kuliah dan pelatihan, saya aktif mengembangkan berbagai proyek, mulai dari aplikasi web realtime hingga RESTful API, dengan teknologi seperti Node.js, Express, Next.js, dan Prisma ORM.
 
 
 ### Tech Stack
